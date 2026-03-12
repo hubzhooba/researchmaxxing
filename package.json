@@ -1,0 +1,6 @@
+{
+  "name": "research",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "scripts/db.js"
+}
